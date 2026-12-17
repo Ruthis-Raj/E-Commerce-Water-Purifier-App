@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Califnco Water Purifier — E-Commerce App (Round 1 Assignment)
 
 React Native (Expo) Android app for **Customers** and **Dealers**, a React + Vite + Tailwind **Admin panel** (Vercel), Firebase backend, Razorpay test payments, OpenStreetMap delivery location, and an **n8n** workflow that posts one product to Instagram daily.
@@ -75,3 +76,6 @@ Customer: register → login → search → product → cart qty → checkout (m
 - Product pictures are clean category illustrations unless the admin sets an `imageUrl` per product (Cloudinary/ImgBB); they are not photos.
 - `/api/create-order` trusts the cart total sent by the app (a production version should recompute from Firestore). Stock is not auto-decremented; admin edits stock.
 - `EXPO_PUBLIC_*` keys are embedded in the APK (acceptable for free-tier demo keys; do not put secrets there).
+=======
+# E-Commerce-Water-Purifier-App
+>>>>>>> 7f8ec3cca51638a59a84d6c32d0df875833d70bb
